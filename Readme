@@ -1,0 +1,86 @@
+<!--========================
+ Team Directory Application
+=========================-->
+A full-stack employee directory application built with ColdFusion REST API backend and React frontend.
+
+<!--========================
+        Task Overview 
+=========================-->
+  # This application demonstrates the integration of ColdFusion backend with a React frontend, featuring employee management with a search functionality.
+
+<!--========================
+        Features 
+=========================-->
+
+  #  RESTful API built with ColdFusion Components (CFC)
+  #  MySQL Database with normalized schema
+  #  React Frontend with modern hooks (useState, useEffect)
+  #  Real-time Search with debouncing for optimal performance
+  #  Responsive Design with clean UI/UX
+  #  CORS-enabled for secure cross-origin requests
+  #  Error Handling with loading states
+  #  Parameterized Queries for SQL injection prevention
+
+
+<!--========================
+  Project Structure
+=========================-->
+# TEAM-DIRECTORY/
+    │
+    ├── Backend/                          # ColdFusion Backend
+    │   ├── api/
+    │   │   └── EmployeeService.cfc      # REST API Component
+    │   ├── db/
+    │   │   └── employees.sql            # Database schema & seed data
+    │   ├── .cfconfig.json               # ColdFusion datasource configuration
+    │   ├── Application.cfc              # Application settings
+    │   └── server.json                  # CommandBox server configuration
+    │
+    └── Frontend/                         # React Frontend
+        ├── node_modules/                # Dependencies
+        ├── public/                      # Static assets
+        ├── src/
+        │   ├── components/
+        │   │   └── EmployeeTable.jsx    # Employee table component
+            |       TeamDirectory
+        │   ├── styles/
+        │   │   └── style.css            # Application styles
+        │   ├── TeamDirectory.jsx        # Main application component
+        │   ├── App.jsx                  # Root component
+        │   ├── App.css                  # Root styles
+        │   ├── main.jsx                 # React entry point
+        │   └── index.css                # Global styles
+        │
+        ├── .gitignore
+        ├── eslint.config.js
+        ├── index.html
+        ├── package.json
+        ├── package-lock.json
+        ├── vite.config.js
+        └── README.md
+
+
+<!--=========================================
+  Installation & Setup
+    Prerequisites
+    Before starting, ensure you have:
+===========================================-->
+# Java JDK 8+ installed
+# CommandBox installed
+# MySQL 8.0+ running
+# Node.js 16+ and npm installed
+
+
+<!--=======================
+   How to start Project 
+========================-->
+<!--  Backend folder mein jao -->
+  # cd TEAM-DIRECTORY/Backend
+
+<!-- Server start -->
+   # box server start
+
+<!-- Frontend -->
+# cd frontend
+# num run dev
+

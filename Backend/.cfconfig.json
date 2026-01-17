@@ -1,0 +1,14 @@
+{
+  "datasources": {
+    "teamDirectory": {
+      "dbdriver": "MySQL",
+      "host": "127.0.0.1",
+      "port": 3306,
+      "database": "teamdirectory",
+      "username": "root",
+      "password": "faraz@123",
+      "class": "com.mysql.cj.jdbc.Driver",
+      "connectionString": "jdbc:mysql://127.0.0.1:3306/teamdirectory?useUnicode=true&characterEncoding=UTF-8&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC"
+    }
+  }
+}
